@@ -1,0 +1,23 @@
+Qn.1 Wap to print the multiples of 5 up to 50.
+START
+ FOR m <- 5 to 50 STEP 5
+   Print m
+END FOR
+END
+
+Qn.2 Wap to calculate the sum of the first 10 natural numbers.
+START
+  sum <- 0
+  FOR k <- 1 to 10
+  sum <- sum + i
+END FOR 
+  Print sum
+END
+
+Qn.3 Wap to display odd numbers from 1 to 20.
+START
+FOR S <- 1 to 20 STEP 2
+  Print S
+END FOR
+END
+
